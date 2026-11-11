@@ -10,17 +10,23 @@
 
 **Using Frames**
 - [Reviews and the welcome tour](Reviews)
+- [Compositions](Compositions)
+- [Places, camera details and search](Places-and-camera)
 - [Share links](Share-links)
+- [Notifications, community and gear](Notifications-community-and-gear)
 - [Public portfolio](Portfolio)
 - [AI](AI)
 - [XMP](XMP)
 - [Cloud sync](Cloud-sync)
 
 **Running it**
+- [Server settings](Server-settings)
+- [Signing in](Sign-in)
 - [People and libraries](People-and-libraries)
 - [Security](Security)
 - [Cloudflare tunnel](Cloudflare-tunnel)
 - [Backup and restore](Backup-and-restore)
+- [Off-server backups](Off-server-backups)
 
 **More**
 - [Known limits](Known-limits)

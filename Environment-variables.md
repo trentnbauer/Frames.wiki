@@ -19,6 +19,7 @@ Two layers. The **stack variables** are set in `.env` (or in Portainer's stack f
 | `AUTH_USER` | `frames` | User name for the optional shared password. |
 | `AUTH_PASSWORD` | empty | A shared password (HTTP Basic, so use HTTPS across networks you do not trust). Empty = none. For Google, GitHub, Microsoft or your own OpenID Connect server use Settings, Sign-in & access instead; both can be on. |
 | `AUTH_DISABLE` | `false` | `true` turns **all** sign-in inside Frames off. Use it for a single-person setup that something else already protects (Cloudflare Access, a VPN, a firewall), or to get back in if a sign-in provider is misconfigured (see [Security](Security)). Anyone who can reach the port can use Frames while it is `true`. |
+| `EMERGENCY_LOGIN` | `true` | Each start, make one temporary one-use administrator (valid five minutes) and write its username and password to the log, for when nobody can sign in. `false` makes none. See [Signing in](Sign-in). |
 | `OIDC_ALLOW_HTTP` | `false` | `true` allows an OpenID Connect server on plain `http://`, on a network you trust. |
 | `SESSION_DAYS` | `14` | How long a sign-in lasts (renewed by use). |
 | `ALLOWED_HOSTS` | empty | Comma-separated public host names (for example `frames.example.com`), needed only when a reverse proxy rewrites the `Host` header. |

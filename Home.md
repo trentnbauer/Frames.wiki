@@ -12,6 +12,9 @@ This wiki is the full documentation. The [README](https://github.com/trentnbauer
 
 ## Using Frames
 - [Reviews and the welcome tour](Reviews): how photographs come back for a rating, compositions, the editor.
+- [Compositions](Compositions): the wall editor, room photo, print sheet and export.
+- [Places, camera details and search](Places-and-camera): the map pin and its public precision, camera fields, ⌘K.
+- [Notifications, community and gear](Notifications-community-and-gear)
 - [Share links](Share-links): sharing a composition or a photoshoot, guests, ratings and suggestions.
 - [Public portfolio](Portfolio): a public website of your best photographs.
 - [AI](AI): tags, descriptions and search by meaning (optional).
@@ -19,10 +22,12 @@ This wiki is the full documentation. The [README](https://github.com/trentnbauer
 - [Cloud sync](Cloud-sync): Google Drive, Dropbox and OneDrive.
 
 ## Running it
+- [Server settings](Server-settings): the ten administrator sections, including the terms and privacy page.
+- [Signing in](Sign-in): emailed codes, passkeys, guest accounts and the emergency login.
 - [People and libraries](People-and-libraries): several people on one server, roles, guests, your profile.
 - [Security](Security): sign-in, what is public, the Turnstile bot check.
 - [Cloudflare tunnel](Cloudflare-tunnel): reach Frames from outside your network.
-- [Backup and restore](Backup-and-restore).
+- [Backup and restore](Backup-and-restore) and [off-server copies](Off-server-backups).
 
 ## More
 - [Known limits](Known-limits) and what Frames is not.

@@ -11,7 +11,10 @@ This wiki is the full documentation. The [README](https://github.com/trentnbauer
 - [Versions and releases](Versions-and-releases): how versions are made, and updating.
 
 ## Using Frames
-- [Reviews and the welcome tour](Reviews): how photographs come back for a rating, compositions, the editor.
+- [App settings](App-settings): theme, full width, Welcome tour and browser-cache troubleshooting.
+- [Composition ideas](Composition-ideas): sets from tags, subjects, colours, locations and visual similarity.
+- [Screenshots](Screenshots): the current desktop UI in both themes.
+- [Reviews and the welcome tour](Reviews): review scheduling, scoped shoot reviews and To do.
 - [Compositions](Compositions): the wall editor, room photo, print sheet and export.
 - [Places, camera details and search](Places-and-camera): the map pin and its public precision, camera fields, ⌘K.
 - [Notifications, community and gear](Notifications-community-and-gear)
@@ -23,7 +26,7 @@ This wiki is the full documentation. The [README](https://github.com/trentnbauer
 
 ## Running it
 - [Server settings](Server-settings): the ten administrator sections, including the terms and privacy page.
-- [Signing in](Sign-in): emailed codes, passkeys, guest accounts and the emergency login.
+- [Signing in](Sign-in): primary sign-in, two-factor policies, sessions and emergency recovery.
 - [People and libraries](People-and-libraries): several people on one server, roles, guests, your profile.
 - [Security](Security): sign-in, what is public, the Turnstile bot check.
 - [Cloudflare tunnel](Cloudflare-tunnel): reach Frames from outside your network.

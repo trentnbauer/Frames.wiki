@@ -54,3 +54,5 @@ Two layers. The **stack variables** are set in `.env` (or in Portainer's stack f
 Everything else (AI, sign-in providers, portfolio, sync) is set in the app, under Settings, and kept in the database.
 
 **Portainer**: use `docker-compose.portainer.yml` (Stacks, Add stack, Web editor). It pulls the published image, reads no files, and takes every stack and container variable above from the stack's *Environment variables* section; only `PHOTOS_DIR` is required.
+
+`AUTH_DISABLE=true` also bypasses Frames 2FA for operator recovery. Restore protection after recovery. Temporary emergency credentials are emitted to Docker/server console logs, not retained in in-app logs, even at Errors-only logging. Two-factor enforcement is an app setting under Server → Sign-in & access and is included in the normal server-settings env export; personal authenticator secrets are not exported.

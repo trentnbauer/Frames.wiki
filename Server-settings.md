@@ -4,18 +4,18 @@ Administrators have ten sections under *Settings, Server*. Settings are saved in
 
 | Section | What it holds |
 |---|---|
-| **Sign-in & access** | Methods, how long a sign-in lasts, whether anyone may sign up, the defaults for new guest links, the bot check. See [Signing in](Sign-in) and [Security](Security). |
-| **Members** | Who can sign in, roles, switching someone off. Members can optionally see each other's shoot names and dates. |
-| **Photos & storage** | Library folders, XMP sidecars, the originals rules and cloud app registrations. Who may connect cloud storage, the fastest sync, a storage cap per person from the cloud, and a **storage limit per person** for uploads (an upload over it is refused; nothing already stored is removed; administrators are not limited). |
+| **Sign-in & access** | Methods, two-factor enforcement (off/admins/all members), how long a sign-in lasts, whether anyone may sign up, the defaults for new guest links, the bot check. See [Signing in](Sign-in) and [Security](Security). |
+| **Members** | Who can sign in, roles, switching someone off and verified administrator factor resets. Members can optionally see each other's shoot names and dates. |
+| **Storage** | Library folders, XMP sidecars, the originals rules and cloud app registrations. Who may connect cloud storage, the fastest sync, a storage cap per person from the cloud, and a **storage limit per person** for uploads (an upload over it is refused; nothing already stored is removed; administrators are not limited). |
 | **Backup** | On or off, daily or weekly, how many to keep, Back up now, history and restore, off-server copies. See [Backup and restore](Backup-and-restore). |
 | **AI** | The AIs everyone can use, who may use them, a monthly limit per person, and whether members may add their own. See [AI](AI). |
 | **Cloudflare tunnel** | See [Cloudflare tunnel](Cloudflare-tunnel). |
 | **Email** | SMTP for sign-in codes and notices, with a health check and the email log. |
 | **Policies** | The terms and the privacy page. See below. |
-| **Storage & processing** | Cache size (the previews opened longest ago are deleted and made again when opened), the preview size, how many photographs are processed at once, rescan, rebuild thumbnails. |
-| **Updates & system** | Version, update channel, health checks, the log level, a window onto the newest log lines (last seven days, downloadable), the env file, restart. |
+| **Cache & processing** | Cache size (the previews opened longest ago are deleted and made again when opened), the preview size, how many photographs are processed at once, rescan, rebuild thumbnails. |
+| **Updates & system** | Version, update channel, health checks, the log level, a window onto the newest log lines (last seven days, downloadable; emergency credentials excluded), the env file, restart. |
 
-Not tested against the real SMTP, Cloudflare, S3 or cloud services.
+Verify integration settings against your own SMTP, Cloudflare, S3 and cloud accounts. See [App settings](App-settings) for per-user display preferences and browser-cache troubleshooting.
 
 ## Policies
 

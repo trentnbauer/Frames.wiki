@@ -9,6 +9,9 @@
 - [Versions and releases](Versions-and-releases)
 
 **Using Frames**
+- [App settings](App-settings)
+- [Composition ideas](Composition-ideas)
+- [Screenshots](Screenshots)
 - [Reviews and the welcome tour](Reviews)
 - [Compositions](Compositions)
 - [Places, camera details and search](Places-and-camera)

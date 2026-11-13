@@ -5,7 +5,11 @@
 - **Cloud storage**: built-in sync covers Google Drive, Dropbox and OneDrive (see [Cloud sync](Cloud-sync)), and any other drive that can be mounted as a folder (S3, WebDAV, SMB, with rclone for example) works as a library. There are no built-in S3 or WebDAV connectors. The three services are tested against stand-in servers, not the live services.
 - **Access**: there are three roles, administrator, member and guest; there are no finer permissions, and no sharing of one library between people except by share links and downloads. OAuth sign-in is tested against stand-in providers that follow the standards, not against live Google, GitHub or Microsoft.
 
+- Display preferences for start page, print units and date format currently save but are not applied throughout the app.
+- Composition ideas require three eligible photos sharing a usable feature, consider up to 400 eligible photos and return up to six ideas. See [Composition ideas](Composition-ideas).
+- Passkeys need HTTPS or localhost and device support. Test actual identity providers/authenticators before enforcing 2FA. The mobile UI has separate ongoing design work; the screenshots document the desktop layout.
+
 
 ## What Frames is not
 
-Left out on purpose, to stay a small tool for one photographer's portfolio: photo editing or RAW development, photobook or print layout, gallery-wall or framing previews, exhibition management, social networking or public galleries beyond the one portfolio page, multi-user collaboration (sign-in only controls who may get in; everyone allowed in has the same access), a photography journal, gamification or challenges, heavy analytics and reporting, automated publishing to other services, two-way file synchronisation, training your own AI models, and elaborate ranking algorithms.
+Left out on purpose, to stay a small tool for one photographer's portfolio: photo editing or RAW development, photobook creation or print-lab ordering, exhibition management, social networking or public galleries beyond the one portfolio page, simultaneous collaborative editing of one shared library, a photography journal, gamification or challenges, heavy analytics and reporting, automated publishing to other services, two-way file synchronisation, training your own AI models, and elaborate ranking algorithms.

@@ -26,3 +26,7 @@ The shared Frames header keeps the Home layout's position across navigation. Bro
 ## Environment warning
 
 The environment-drift warning stays above the sticky app header. Header and sticky browse controls are offset by the warning’s measured height, including wrapped mobile layouts; without the warning, the normal header position is preserved.
+
+## In-app confirmations
+
+Confirmations and typed confirmations use Frames’ themed modals throughout the app, including deletion, account security, restoring backups and changing storage policies. Cancel, Escape or clicking outside cancels the pending action. When a confirmation opens above another modal, Escape closes only the top modal.

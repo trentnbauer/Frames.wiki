@@ -21,3 +21,7 @@
 [Signing in](Sign-in) documents authenticator QR enrolment, verified passkeys, recovery codes, server enforcement and administrator recovery. Covered private APIs remain blocked until a factor is verified; guests and the temporary emergency administrator are exempt. Emergency credentials stay in Docker/server console logs and are excluded/redacted from the app viewer and downloads.
 
 Browser cache reset is scoped to the Frames origin and expires only its host-only session cookie. It does not clear cookies for sibling subdomains. See [App settings](App-settings).
+
+## Application review
+
+The [16 November 2026 application review](https://github.com/trentnbauer/Frames/blob/main/docs/security-review-2026-11-16.md) records API authorization and sharing fixes, test coverage, scope and tracked follow-up findings.

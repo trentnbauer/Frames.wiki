@@ -29,3 +29,7 @@ An administrator can edit them under *Settings, Server, Policies*:
 - The privacy page also takes the operator's name, a contact and a free note, shown at the top and bottom.
 
 The privacy page describes what the software does. It is not legal advice; check it against the rules that apply to you.
+
+## Updates and deployment
+
+**Server → Updates & system** shows the current version, the release check and the “Show admins what’s new” preference. The update-channel selector has been removed; deploy the desired Docker image tag through your server configuration.

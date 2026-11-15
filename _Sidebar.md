@@ -9,6 +9,10 @@
 - [Versions and releases](Versions-and-releases)
 
 **Using Frames**
+- [Library workflows](Library-workflows): bulk edits, recovery, saved views and history.
+- [Gear and wishlist](Gear-and-wishlist)
+- [Photoshoots](Photoshoots)
+- [Tags and subjects](Tags-and-subjects)
 - [App settings](App-settings)
 - [Composition ideas](Composition-ideas)
 - [Screenshots](Screenshots)

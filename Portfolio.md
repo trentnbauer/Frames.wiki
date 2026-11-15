@@ -12,4 +12,6 @@ Settings, Portfolio turns one composition into a public website (your name, tagl
 
 ## Management shortcuts and manually added photos
 
-The owner sees **Edit Portfolio** and **Edit Gear** as text links when their sign-in is available on that address; other visitors do not. A separate hostname needs the app public URL and an owner session available there. Manually added portfolio photos are managed under **Settings → Your library → Portfolio → Added by hand**. The automatic backing list is hidden from Compositions; an ordinary composition deliberately selected for the portfolio remains visible.
+Your own public portfolio shows **Edit Portfolio** and **Edit Gear** at the top left when your sign-in is available on that address. Other visitors do not see them. A separate portfolio hostname needs the app's public URL configured and an owner session available there; cookies do not carry across unrelated domains. Shared-password access and an unprotected local instance also show the owner's links. Portfolio configuration containing these links is never cached. These controls are plain text links.
+
+Photographs added to the portfolio by hand are managed under **Settings → Portfolio → Added by hand**. The automatic backing list is hidden from Compositions; a regular composition deliberately chosen for the portfolio remains visible.

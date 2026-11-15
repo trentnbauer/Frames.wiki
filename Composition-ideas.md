@@ -17,3 +17,5 @@ Each idea explains why its photos belong together. Different reasons are rotated
 **Start this composition** creates a composition with the suggested candidates. **Not for me** records a rejection so those candidates do not come back as composition ideas. Missing photographs, variants, unaccepted/rejected tags and photos with an average rating below 3.5 do not qualify. The engine considers up to 400 eligible photographs, prioritised by learned preferences, and returns up to six ideas.
 
 If no idea appears, check for at least three eligible photos sharing an accepted tag/subject, analysed colour or usable location. A library with no shared feature can legitimately show **No ideas yet**.
+
+Ideas can come from one photoshoot and include unrated photos; completed reviews and AI embeddings are not required.

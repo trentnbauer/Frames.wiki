@@ -10,6 +10,12 @@ A **Share** button on every composition and photoshoot makes an address like `/s
 
 Anyone who has the address can use it, so treat it like a key and send it privately.
 
-## Link controls
+## Manage independent links
 
-Set permissions, expiry, guest-name requirements and optional PIN before choosing **Create link**. Existing links can be copied, previewed, updated, regenerated or stopped. Photoshoots offer ratings and downloads; compositions can also offer suggestions and a wall-only view. A photoshoot review remains scoped to that shoot. Composition guest suggestions do not alter the owner’s wall until approved. The current dialog manages its current link configuration; multiple independent configurations per item are separate design work.
+The Share modal lists all links for the selected photoshoot or composition. Choose a link in the sidebar to name it and change its own permissions, expiry, PIN and invitations. **+ New link** opens a fresh draft and **Create link** adds it without replacing existing addresses. **Replace address** invalidates only the selected address after confirmation; **Stop this link** stops only that link. Stopped and expired links remain visible and can be explicitly reactivated (an expired link gets a new three-week expiry). On phones the link list sits above the settings. Names save on blur; other settings save immediately.
+
+## Permissions and scope
+
+Photoshoot and composition sharing use the same dialog. Choose permissions, expiry, name and optional PIN before **Create link**; existing links can be copied, previewed, updated, regenerated or stopped. Photoshoots offer ratings and downloads; compositions also offer suggestions and wall-only viewing. Composition guest suggestions do not change the owner’s wall until approved. Only the wall excludes unselected candidates even when the wall is empty.
+
+See [Composition arrangements](Composition-arrangements) for sharing a pinned version.

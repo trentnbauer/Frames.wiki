@@ -11,6 +11,10 @@ This wiki is the full documentation. The [README](https://github.com/trentnbauer
 - [Versions and releases](Versions-and-releases): how versions are made, and updating.
 
 ## Using Frames
+- [Library workflows](Library-workflows): bulk edits, recovery, saved views and history.
+- [Gear and wishlist](Gear-and-wishlist)
+- [Photoshoots](Photoshoots)
+- [Tags and subjects](Tags-and-subjects)
 - [App settings](App-settings): theme, full width, Welcome tour and browser-cache troubleshooting.
 - [Composition ideas](Composition-ideas): sets from tags, subjects, colours, locations and visual similarity.
 - [Screenshots](Screenshots): the current desktop UI in both themes.
@@ -35,3 +39,5 @@ This wiki is the full documentation. The [README](https://github.com/trentnbauer
 ## More
 - [Known limits](Known-limits) and what Frames is not.
 - [Development](Development).
+
+Import history is available from Library and upload completion. Home keeps its review, photo, composition and wishlist content without an imports shortcut.

@@ -9,7 +9,7 @@ Composition cards show the saved layout, orientation, frames, mats, crops and bo
 ## The editor
 
 - **Name:** type directly into the title. Enter or leaving the field saves; Escape cancels; a blank name restores the previous one. The Share dialog uses the current name too.
-- **Prints:** add prints, choose their size/orientation and drag them into position. Select a print to change its frame, mat or crop. These previews never alter the original photograph.
+- **Prints:** add prints, choose their size/orientation and click to select one, then drag it into position. Select a print to change its frame, mat or crop. These previews never alter the original photograph.
 - **Candidates:** add photographs from a shoot, Library, search/selection or To do. Select a print, then choose a candidate to fill it. Remove a candidate from this composition without deleting it from the library; if it is currently in a print, Frames asks before clearing that placement.
 - **Room photo:** add one from the wall controls, mark a known width and preview the prints at scale. The room picture is kept privately and is not included in share links or the portfolio.
 - **Sharpness:** each print shows its print resolution and warns when it falls below the target pixels per inch.
@@ -32,7 +32,7 @@ Previously printed compositions migrate to Done; other compositions start in Pro
 
 ## Pan and zoom
 
-Scroll over the composition wall, pinch a trackpad, or use two fingers on a touchscreen to zoom from 50% to 400%. The bottom-left **−** and **+** buttons zoom around the centre. Frames and the background move together immediately during pan and zoom, without animating their positions or sizes behind the pointer. Drag empty wall space to pan. These controls also work in fullscreen and guest editors. Zoom and pan affect only the current view: print sizes, positions, photo crops and exports stay the same. Scrolling a settings panel keeps scrolling that panel. The view resets when the editor is reopened.
+Scroll over the composition wall, pinch a trackpad, or use two fingers on a touchscreen to zoom from 50% to 400%. The bottom-left **−** and **+** buttons zoom around the centre. Frames and the background move together immediately during pan and zoom, without animating their positions or sizes behind the pointer. Drag empty wall space to pan. Hold **Space** and drag anywhere on the wall, including over a frame, or drag with the middle mouse button, to pan without moving frames. Click a frame to select it before dragging it to move; pointer movements smaller than six screen pixels do not move it. These controls also work in fullscreen and guest editors. Zoom and pan affect only the current view: print sizes, positions, photo crops and exports stay the same. Scrolling a settings panel keeps scrolling that panel. The view resets when the editor is reopened.
 
 The controls show only −/+; the help text runs beside them along the bottom.
 

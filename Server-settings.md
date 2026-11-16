@@ -33,3 +33,5 @@ The privacy page describes what the software does. It is not legal advice; check
 ## Updates and deployment
 
 **Server → Updates & system** shows the current version, the release check and the “Show admins what’s new” preference. The update-channel selector has been removed; deploy the desired Docker image tag through your server configuration.
+
+**Storage per person** is under **Server settings → Storage → Local → Member storage**. This limit covers each member’s combined local and cloud usage; administrators are exempt. The setting also appears at this location in Settings search.

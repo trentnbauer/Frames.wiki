@@ -15,3 +15,13 @@ Use it as the stack's env: `docker compose --env-file frames.env up -d`, or save
 ## What the file leaves out
 
 Only settings are written. Things Frames records as it runs are left out, because they would be stale in a file and would only ever show as a difference from the app: when the tunnel was last set up and the last problem Cloudflare reported, when a cloud folder last synced, counters such as the month's shared AI use, the welcome-tour and migration markers, generated keys and cached release notes. If an older file still holds some, they are ignored on start, and what Frames recorded is kept. The red banner that says the app differs from the env file counts only real settings.
+
+## Signed in through Cloudflare Access
+
+Turning on *Allow exporting the env file* needs a sign-in from the last five minutes. If you signed in through Cloudflare Access, Frames reads that time from the Access login itself. A fresh Frames session isn't enough, because Access signs you back into Frames by itself. If Access signed you in longer ago than that, Frames says so. To fix it:
+
+1. Open `/cdn-cgi/access/logout` on Frames' address to sign out of Access.
+2. Open Frames again and sign in through Access.
+3. Turn the setting on within five minutes.
+
+If you opened Frames at an address Access doesn't protect, such as a LAN address, Frames asks you to use the Access address. Earlier versions sent you through Frames' sign-in again instead, which failed with "Cloudflare Access did not pass a login to Frames" and left the setting off.

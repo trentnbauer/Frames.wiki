@@ -19,3 +19,7 @@ The Share modal lists all links for the selected photoshoot or composition. Choo
 Photoshoot and composition sharing use the same dialog. Choose permissions, expiry, name and optional PIN before **Create link**; existing links can be copied, previewed, updated, regenerated or stopped. Photoshoots offer ratings and downloads; compositions also offer suggestions and wall-only viewing. Composition guest suggestions do not change the owner’s wall until approved. Only the wall excludes unselected candidates even when the wall is empty.
 
 See [Composition arrangements](Composition-arrangements) for sharing a pinned version.
+
+## PIN-locked links
+
+After five wrong PINs, a link is locked on that device for 15 minutes. Wrong PINs are also counted per network address: after 20 wrong PINs from one address, the link is locked for everyone at that address for 15 minutes, even on a new device. Other addresses are not affected. Behind a reverse proxy, set `TRUST_PROXY` so Frames sees each visitor's own address. Otherwise all visitors share the proxy's address and count against each other.

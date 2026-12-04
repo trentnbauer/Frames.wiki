@@ -12,6 +12,12 @@ Administrators choose primary sign-in methods under **Settings → Server → Si
 
 Guest accounts keep a Shared with you list without receiving a library. A guest can still use a share link without creating an account, according to that link's permissions.
 
+**Provider sign-ins finish in the same browser.** A sign-in through an OAuth or OpenID provider is only accepted in the browser that started it (a short-lived cookie, `frames_flow`, is set when you choose the provider). Opening the provider's return address in another browser or device shows "This sign-in was not started in this browser. Please start again." Start the sign-in again from the sign-in page in the browser you want to use.
+
+**Adding another way to sign in.** Finish adding an account (Settings, Security, Add another way to sign in) in the same browser you started from, while still signed in. If the provider sends you back to a different browser, or after you have signed out, Frames refuses with "Sign in first" and nothing is added.
+
+**Links in emailed codes.** The links in a sign-in code email ("Open Frames", Email settings, Terms) and the server name it shows come from the **public address** in Settings, Sign-in & access. If no public address is set, Frames uses the address the browser asked for only when it is listed in `ALLOWED_HOSTS`. Otherwise the email has the code but no working links. Set the public address so these links work.
+
 ## Personal passwords
 
 Personal **email and password** sign-in is available when an administrator enables **Settings → Server → Sign-in & access → Allow password sign-in** (off by default). Members set or change their own password under **Your library → Password & security**. Passwords must be 12–256 characters; password managers and pasting work. The sign-in page offers **Sign in with a password** only while the method is enabled, and the server refuses direct password requests when it is disabled. Existing sessions remain signed in. The separate `AUTH_PASSWORD` shared server password and temporary emergency administrator are unchanged.

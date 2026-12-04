@@ -1,6 +1,8 @@
 # Compositions
 
-A composition is a wall of prints planned to scale: print sizes, frames, mats, crops, stacked photographs and the candidates that might fill them. Open **Compositions** to see **Progress → Review → Done**, shown with **circle → diamond → square**. The list title, New composition, workflow tabs, search and sort stay visible below the app header while scrolling.
+A composition is a wall of prints planned to scale: print sizes, frames, mats, crops, stacked photographs and the candidates that might fill them. Open **Compositions** to see **Progress → Review → Done**, shown with **circle → diamond → square**.
+
+The bar under the title chooses what is listed: **Frames**, **Zines**, **Carousels** or **Notebooks** (each with its count), a search, the stage (**Progress**, **Review**, **Done**, with how many of the chosen kind are in each), **Created** or **Updated** order, and the arrow for newest or oldest first. Created follows the order things were made in. The choices stay in the page address, so coming back from a composition shows the same list. The title, New composition and this bar stay visible below the app header while scrolling. On the Zines, Carousels or Notebooks view, the main button (and N) reads **New zine**, **New carousel** or **New notebook** and starts one of those. On a phone the same choices are a search, **Frames / Zines / Carousels / Notebooks** tabs, the stage, and an order menu (**Updated** or **Created**, newest or oldest first) beside the count; the + button starts whatever kind is showing.
 
 Composition cards show the saved layout, orientation, frames, mats, crops and both photographs in stacked prints, fitted closely to the preview. Candidate grids use thumbnails; the wall uses larger previews.
 
@@ -12,7 +14,8 @@ Composition cards show the saved layout, orientation, frames, mats, crops and bo
 - **Prints:** add prints, choose their size/orientation and click to select one, then drag it into position. Select a print to change its frame, mat or crop. These previews never alter the original photograph.
 - **Candidates:** add photographs from a shoot, Library, search/selection or To do. Select a print, then choose a candidate to fill it. Remove a candidate from this composition without deleting it from the library; if it is currently in a print, Frames asks before clearing that placement.
 - **Room photo:** add one from the wall controls, mark a known width and preview the prints at scale. The room picture is kept privately and is not included in share links or the portfolio.
-- **Sharpness:** each print shows its print resolution and warns when it falls below the target pixels per inch.
+- **Sharpness:** each print shows its print resolution and warns when it falls below the target pixels per inch. Moving a composition to Review or Done asks first if any print is below the sharpness setting; on a phone the same prints are listed on the composition page.
+- **Starting sizes:** a new composition starts with print sizes the best photograph in its pool can fill at 300 PPI (A-series sizes only); raise them in the editor. Wall sizes show one decimal everywhere (0.9 × 0.6 m).
 
 The editor title/action bar scrolls with the page; it is deliberately not sticky. This is separate from the sticky Compositions list header.
 
@@ -42,4 +45,4 @@ The controls show only −/+; the help text runs beside them along the bottom.
 
 A shared composition can allow ratings, downloads and layout/photo/frame suggestions. Guest edits are a proposed copy: they change nothing until you approve them. See [Share links](Share-links).
 
-See also [saved arrangements and pinned versions](Composition-arrangements).
+See also [saved arrangements and pinned versions](Composition-arrangements), [Zines](Zines) (printable booklets) and [Instagram carousels](Instagram-carousels) and [Notebooks](Notebooks), which open in the same editor.
